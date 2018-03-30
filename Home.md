@@ -3,7 +3,7 @@
 ## Imprimarea 3D. Sfaturi si Trucuri
 
 WEBSITE:
-[Imprimarea 3D. Sfaturi si Trucuri](https://3dtutorials.alexgrigoras.xyz/)
+[Imprimarea 3D. Sfaturi si Trucuri](https://3dprinting.alexgrigoras.xyz/)
 
 MEMBERS: 
 * Grigoras Alexandru (lider)
