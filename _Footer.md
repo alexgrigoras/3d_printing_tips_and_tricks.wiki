@@ -1,1 +1,1 @@
-@Imprimarea 3D. Sfaturi si trucuri
+@Imprimarea 3D. Sfaturi și trucuri
