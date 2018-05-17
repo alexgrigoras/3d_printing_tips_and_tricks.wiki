@@ -4,14 +4,14 @@
 
 ### Cuprins: ###
 
-### Atentie: ###
+###  Atenție: ###
 
 **Conectarea la serverul de servicii: http://localhost:5003/TestManagerWebServices/`**
 
 ### Versiune: ###
 1.0 alfa
 
-### Cerinte: ###
+### Cerinţe: ###
 
  * Java SE Development Kit 8
  * Apache Tomcat 8.5
@@ -23,13 +23,13 @@ HTTP methods: `GET`, `POST`, `PUT`, `DELETE` and `PATCH` utilizate de serviciile
 
 HTTP method | `/api/test`           
 ----------- | ---------------------------------- 
-`GET`       | *Returneaza testele*              
-`POST`      | *Adauga un test*                
-`PUT`       | N/A (Inlocuieste testele) 
-`DELETE`    | N/A (Sterge un test) 
+`GET`       | *Returnează testele*              
+`POST`      | *Adaugă un test*                
+`PUT`       | N/A (înlocuieşte testele) 
+`DELETE`    | N/A (Şterge un test) 
 `PATCH`     | N/A (Nu e utilizat in general!)          
 
-Repository-ul contine proiectul Maven TestManager ce are urmatoarele module:
+Repository-ul conţine proiectul Maven TestManager ce are următoarele module:
 
 * `TestManagerCore`
     + `ro.tutoriale3d.testmanager.core.Test`
