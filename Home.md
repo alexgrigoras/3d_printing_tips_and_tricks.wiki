@@ -1,4 +1,4 @@
-# Imprimarea 3D. Sfaturi si Trucuri
+# Imprimarea 3D. Sfaturi și Trucuri
 
 ## Pentru ce este acest repository? ##
 
@@ -43,7 +43,7 @@ Repository-ul conţine proiectul Maven TestManager ce are următoarele module:
     + `ro.tutoriale3d.testmanager.client.TestManagerClient`
 
 ### Website: ###
-[Imprimarea 3D. Sfaturi si Trucuri](http://3dprinting.alexgrigoras.xyz/)
+[Imprimarea 3D. Sfaturi și Trucuri](http://3dprinting.alexgrigoras.xyz/)
 
 ### Membrii: ###
 * Grigoras Alexandru [lider]
