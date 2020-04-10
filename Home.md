@@ -1,35 +1,34 @@
-# Imprimarea 3D. Sfaturi și Trucuri
+# 3D Printing. Tips and tricks
 
-## Pentru ce este acest repository? ##
+## What is this repository for? ##
 
-### Cuprins: ###
+### Content: ###
 
-###  Atenție: ###
+###  Connection: ###
 
-**Conectarea la serverul de servicii: http://localhost:5003/TestManagerWebServices/`**
+**Connecting to the service server: http://localhost:5003/TestManagerWebServices/`**
 
-### Versiune: ###
-1.0 alfa
+### Version: ###
+1.0 alpha
 
-### Cerinţe: ###
+### Requirements: ###
 
  * Java SE Development Kit 8
  * Apache Tomcat 8.5
  * Eclipse IDE for Java EE Developers Oxygen 2
  * Maven
 
-### Detalii: ###
-HTTP methods: `GET`, `POST`, `PUT`, `DELETE` and `PATCH` utilizate de serviciile web REST:
+### Details: ###
+HTTP methods: `GET`, `POST`, `PUT`, `DELETE` and `PATCH` used by REST web services:
 
 HTTP method | `/api/test`           
 ----------- | ---------------------------------- 
-`GET`       | *Returnează testele*              
-`POST`      | *Adaugă un test*                
-`PUT`       | N/A (înlocuieşte testele) 
-`DELETE`    | N/A (Şterge un test) 
-`PATCH`     | N/A (Nu e utilizat in general!)          
+`GET`       | *Returns the tests*              
+`POST`      | *Adds a test*                
+`PUT`       | N/A (Replace the tests) 
+`DELETE`    | N/A (Delete test) 
 
-Repository-ul conţine proiectul Maven TestManager ce are următoarele module:
+The repository of the Maven TestManager project has the following modules:
 
 * `TestManagerCore`
     + `ro.tutoriale3d.testmanager.core.Test`
@@ -42,11 +41,8 @@ Repository-ul conţine proiectul Maven TestManager ce are următoarele module:
 * `TestManagerClient`
     + `ro.tutoriale3d.testmanager.client.TestManagerClient`
 
-### Website: ###
-[Imprimarea 3D. Sfaturi și Trucuri](http://3dprinting.alexgrigoras.xyz/)
-
-### Membrii: ###
-* Grigoras Alexandru [lider]
+### Contributors: ###
+* Grigoras Alexandru [admin]
 * Bodnariu Andreea
 * Luncanu Iuliana
 * Suflet Ioan
